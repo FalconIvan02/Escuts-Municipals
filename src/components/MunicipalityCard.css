@@ -1,0 +1,53 @@
+.mcard {
+  background: #ffffff;
+  border: 0.5px solid #e0d8c4;
+  border-radius: 8px;
+  padding: 10px 6px 8px;
+  cursor: pointer;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 105px;
+  gap: 5px;
+  transition: border-color 0.15s ease, transform 0.12s ease, background 0.12s ease;
+  font-family: 'Crimson Pro', serif;
+}
+
+.mcard:hover {
+  border-color: #b8942e;
+  transform: translateY(-2px);
+}
+
+.mcard--active {
+  border: 1.5px solid #b8942e;
+  background: #fffdf5;
+}
+
+.mcard__thumb {
+  width: 48px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mcard__thumb img {
+  max-width: 46px;
+  max-height: 56px;
+  object-fit: contain;
+}
+
+.mcard__name {
+  font-size: 11.5px;
+  color: #1a1510;
+  line-height: 1.25;
+  font-weight: 400;
+}
+
+.mcard__comarca {
+  font-size: 10px;
+  color: #7a6a50;
+  font-style: italic;
+}
